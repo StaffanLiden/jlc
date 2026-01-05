@@ -1,0 +1,1797 @@
+[ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [BgImage,9,27,34]; @symbol_type<0> = [ResourceId,9,38,48]; ]
+        var BgImage as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 10; @position = 27; initialized = true; @symbol_vardef = [HandHour,10,27,35]; @symbol_type<0> = [ResourceId,10,39,49]; ]
+        var HandHour as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 11; @position = 27; initialized = true; @symbol_vardef = [HandMin,11,27,34]; @symbol_type<0> = [ResourceId,11,38,48]; ]
+        var HandMin as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 12; @position = 27; initialized = true; @symbol_vardef = [HandSec,12,27,34]; @symbol_type<0> = [ResourceId,12,38,48]; ]
+        var HandSec as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [Background,13,27,37]; @symbol_type<0> = [ResourceId,13,41,51]; ]
+        var Background as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,14,27,39]; @symbol_type<0> = [ResourceId,14,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 17; @symbol_moduledef = [Layouts,17,11,18]; ]
+    module Layouts {
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 17; ]
+        <init> {
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 18; @symbol_functiondef = [WatchFace,18,17,26]; @symbol_param<0> = [dc,18,27,29]; @symbol_param<0>_type<0> = [Graphics,18,33,41]; @symbol_param<0>_type<1> = [Dc,18,42,44]; @symbol_return<0> = [Array,18,49,54]; @symbol_return<1> = [WatchUi,18,55,62]; @symbol_return<2> = [Drawable,18,63,71]; ]
+        function WatchFace(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_start:
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 19 12 ]
+            [ "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_start" "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_stop" ]
+            %rez_cmp_local_var_dc_getHeight.1 = local;
+            symbol [ rez_cmp_local_var_dc_getHeight %rez_cmp_local_var_dc_getHeight.1 19 16 46 ];
+            %tmp.1 = lgetv %dc;
+            symbol [ dc %tmp.1 19 49 51 ];
+            symbol [ getHeight %tmp.2 19 52 61 ];
+            %tmp.2 = getv function %tmp.1 :getHeight;
+            %tmp.3 = invoke %tmp.1 %tmp.2();
+            lputv %rez_cmp_local_var_dc_getHeight.1 %tmp.3;
+            symbol [ rez_cmp_local_var_dc_getHeight %rez_cmp_local_var_dc_getHeight.1 19 16 46 ];
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 21 12 ]
+            [ "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_start" "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_stop" ]
+            %rez_cmp_local_var_dc_getWidth.2 = local;
+            symbol [ rez_cmp_local_var_dc_getWidth %rez_cmp_local_var_dc_getWidth.2 21 16 45 ];
+            %tmp.4 = lgetv %dc;
+            symbol [ dc %tmp.4 21 48 50 ];
+            symbol [ getWidth %tmp.5 21 51 59 ];
+            %tmp.5 = getv function %tmp.4 :getWidth;
+            %tmp.6 = invoke %tmp.4 %tmp.5();
+            lputv %rez_cmp_local_var_dc_getWidth.2 %tmp.6;
+            symbol [ rez_cmp_local_var_dc_getWidth %rez_cmp_local_var_dc_getWidth.2 21 16 45 ];
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 23 12 ]
+            [ "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_start" "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_stop" ]
+            %rez_cmp_local_bitmap_Background.3 = local;
+            symbol [ rez_cmp_local_bitmap_Background %rez_cmp_local_bitmap_Background.3 23 16 47 ];
+            symbol [ WatchUi %tmp.9 23 54 61 ];
+            %tmp.9 = getm $.Toybox.WatchUi;
+            symbol [ Bitmap %tmp.10 23 62 68 ];
+            %tmp.10 = getv function ? %tmp.9 :Bitmap;
+            %tmp.11 = newd 4;
+            %tmp.13 = const :identifier;
+            symbol [ identifier %tmp.13 23 71 81 const ];
+            %tmp.14 = "Background";
+            %tmp.15 = dup %tmp.11;
+            %tmp.16 = aputv %tmp.15 %tmp.13 %tmp.14;
+            %tmp.18 = const :rezId;
+            symbol [ rezId %tmp.18 23 98 103 const ];
+            symbol [ $ %tmp.19 23 105 106 ];
+            %tmp.19 = getm $;
+            symbol [ Rez %tmp.20 23 107 110 ];
+            %tmp.20 = getv %tmp.19 :Rez;
+            symbol [ Drawables %tmp.21 23 111 120 ];
+            %tmp.21 = getv %tmp.20 :Drawables;
+            symbol [ Background %tmp.22 23 121 131 ];
+            %tmp.22 = getv %tmp.21 :Background;
+            %tmp.23 = dup %tmp.16;
+            %tmp.24 = aputv %tmp.23 %tmp.18 %tmp.22;
+            %tmp.26 = const :locX;
+            symbol [ locX %tmp.26 23 134 138 const ];
+            symbol [ WatchUi %tmp.27 23 140 147 ];
+            %tmp.27 = getm $.Toybox.WatchUi;
+            symbol [ LAYOUT_HALIGN_CENTER %tmp.28 23 148 168 ];
+            %tmp.28 = getv %tmp.27 :LAYOUT_HALIGN_CENTER;
+            %tmp.29 = dup %tmp.24;
+            %tmp.30 = aputv %tmp.29 %tmp.26 %tmp.28;
+            %tmp.32 = const :locY;
+            symbol [ locY %tmp.32 23 171 175 const ];
+            symbol [ WatchUi %tmp.33 23 177 184 ];
+            %tmp.33 = getm $.Toybox.WatchUi;
+            symbol [ LAYOUT_VALIGN_CENTER %tmp.34 23 185 205 ];
+            %tmp.34 = getv %tmp.33 :LAYOUT_VALIGN_CENTER;
+            %tmp.35 = dup %tmp.30;
+            %tmp.36 = aputv %tmp.35 %tmp.32 %tmp.34;
+            %tmp.7 = newc %tmp.10 (%tmp.36);
+            lputv %rez_cmp_local_bitmap_Background.3 %tmp.7;
+            symbol [ rez_cmp_local_bitmap_Background %rez_cmp_local_bitmap_Background.3 23 16 47 ];
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 24 12 ]
+            %tmp.37 = lgetv %rez_cmp_local_bitmap_Background.3;
+            symbol [ rez_cmp_local_bitmap_Background %tmp.37 24 12 43 ];
+            symbol [ setLocation %tmp.38 24 44 55 ];
+            %tmp.38 = getv function %tmp.37 :setLocation;
+            %tmp.39 = lgetv %rez_cmp_local_var_dc_getWidth.2;
+            symbol [ rez_cmp_local_var_dc_getWidth %tmp.39 24 58 87 ];
+            %tmp.40 = lgetv %rez_cmp_local_bitmap_Background.3;
+            symbol [ rez_cmp_local_bitmap_Background %tmp.40 24 90 121 ];
+            symbol [ width %tmp.41 24 122 127 ];
+            %tmp.41 = getv %tmp.40 :width;
+            %tmp.42 = sub %tmp.39 %tmp.41;
+            %tmp.43 = 0.5;
+            %tmp.44 = mul %tmp.42 %tmp.43;
+            %tmp.45 = lgetv %rez_cmp_local_var_dc_getHeight.1;
+            symbol [ rez_cmp_local_var_dc_getHeight %tmp.45 24 139 169 ];
+            %tmp.46 = lgetv %rez_cmp_local_bitmap_Background.3;
+            symbol [ rez_cmp_local_bitmap_Background %tmp.46 24 172 203 ];
+            symbol [ height %tmp.47 24 204 210 ];
+            %tmp.47 = getv %tmp.46 :height;
+            %tmp.48 = sub %tmp.45 %tmp.47;
+            %tmp.49 = 0.5;
+            %tmp.50 = mul %tmp.48 %tmp.49;
+            invoke %tmp.37 %tmp.38(%tmp.44, %tmp.50);
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 26 12 ]
+            [ "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_start" "c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_stop" ]
+            %rez_cmp_local_text_TimeLabel.4 = local;
+            symbol [ rez_cmp_local_text_TimeLabel %rez_cmp_local_text_TimeLabel.4 26 16 44 ];
+            symbol [ WatchUi %tmp.53 26 51 58 ];
+            %tmp.53 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.54 26 59 63 ];
+            %tmp.54 = getv function ? %tmp.53 :Text;
+            %tmp.55 = newd 6;
+            %tmp.57 = const :identifier;
+            symbol [ identifier %tmp.57 26 66 76 const ];
+            %tmp.58 = "TimeLabel";
+            %tmp.59 = dup %tmp.55;
+            %tmp.60 = aputv %tmp.59 %tmp.57 %tmp.58;
+            %tmp.62 = const :color;
+            symbol [ color %tmp.62 26 92 97 const ];
+            symbol [ Graphics %tmp.63 26 99 107 ];
+            %tmp.63 = getm $.Toybox.Graphics;
+            symbol [ COLOR_BLUE %tmp.64 26 108 118 ];
+            %tmp.64 = getv %tmp.63 :COLOR_BLUE;
+            %tmp.65 = dup %tmp.60;
+            %tmp.66 = aputv %tmp.65 %tmp.62 %tmp.64;
+            %tmp.68 = const :locX;
+            symbol [ locX %tmp.68 26 121 125 const ];
+            %tmp.69 = lgetv %rez_cmp_local_var_dc_getWidth.2;
+            symbol [ rez_cmp_local_var_dc_getWidth %tmp.69 26 128 157 ];
+            %tmp.70 = 0.5;
+            %tmp.71 = mul %tmp.69 %tmp.70;
+            %tmp.72 = dup %tmp.66;
+            %tmp.73 = aputv %tmp.72 %tmp.68 %tmp.71;
+            %tmp.75 = const :locY;
+            symbol [ locY %tmp.75 26 167 171 const ];
+            %tmp.76 = lgetv %rez_cmp_local_var_dc_getHeight.1;
+            symbol [ rez_cmp_local_var_dc_getHeight %tmp.76 26 175 205 ];
+            %tmp.77 = lgetv %dc;
+            symbol [ dc %tmp.77 26 208 210 ];
+            symbol [ getFontHeight %tmp.78 26 211 224 ];
+            %tmp.78 = getv function %tmp.77 :getFontHeight;
+            symbol [ Graphics %tmp.79 26 225 233 ];
+            %tmp.79 = getm $.Toybox.Graphics;
+            symbol [ FONT_LARGE %tmp.80 26 234 244 ];
+            %tmp.80 = getv %tmp.79 :FONT_LARGE;
+            %tmp.81 = invoke %tmp.77 %tmp.78(%tmp.80);
+            %tmp.82 = sub %tmp.76 %tmp.81;
+            %tmp.83 = 0.5;
+            %tmp.84 = mul %tmp.82 %tmp.83;
+            %tmp.85 = dup %tmp.73;
+            %tmp.86 = aputv %tmp.85 %tmp.75 %tmp.84;
+            %tmp.88 = const :justification;
+            symbol [ justification %tmp.88 26 256 269 const ];
+            symbol [ Graphics %tmp.89 26 271 279 ];
+            %tmp.89 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.90 26 280 299 ];
+            %tmp.90 = getv %tmp.89 :TEXT_JUSTIFY_CENTER;
+            %tmp.91 = dup %tmp.86;
+            %tmp.92 = aputv %tmp.91 %tmp.88 %tmp.90;
+            %tmp.94 = const :font;
+            symbol [ font %tmp.94 26 302 306 const ];
+            symbol [ Graphics %tmp.95 26 308 316 ];
+            %tmp.95 = getm $.Toybox.Graphics;
+            symbol [ FONT_LARGE %tmp.96 26 317 327 ];
+            %tmp.96 = getv %tmp.95 :FONT_LARGE;
+            %tmp.97 = dup %tmp.92;
+            %tmp.98 = aputv %tmp.97 %tmp.94 %tmp.96;
+            %tmp.51 = newc %tmp.54 (%tmp.98);
+            lputv %rez_cmp_local_text_TimeLabel.4 %tmp.51;
+            symbol [ rez_cmp_local_text_TimeLabel %rez_cmp_local_text_TimeLabel.4 26 16 44 ];
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 28 12 ]
+            %tmp.99 = newa 2 Array<WatchUi.Drawable>;
+            symbol [ Array %tmp.99 28 86 91 ];
+            symbol [ WatchUi %tmp.99 28 92 99 ];
+            symbol [ Drawable %tmp.99 28 100 108 ];
+            %tmp.100 = lgetv %rez_cmp_local_bitmap_Background.3;
+            symbol [ rez_cmp_local_bitmap_Background %tmp.100 28 20 51 ];
+            %tmp.101 = dup %tmp.99;
+            %tmp.102 = aputv %tmp.101 0 %tmp.100;
+            %tmp.103 = lgetv %rez_cmp_local_text_TimeLabel.4;
+            symbol [ rez_cmp_local_text_TimeLabel %tmp.103 28 53 81 ];
+            %tmp.104 = dup %tmp.102;
+            %tmp.105 = aputv %tmp.104 1 %tmp.103;
+            ret %tmp.105;
+c__Users_staff_Desktop_Garmin_jlc_jlc_bin_gen_006_B4536_00_source_Rez_mcgen_18_73_29_8_stop:
+        }
+    }
+    [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 32; @symbol_moduledef = [Strings,32,11,18]; ]
+    module Strings {
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 32; ]
+        <init> {
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 33; @position = 27; initialized = true; @symbol_vardef = [ColorLightGray,33,27,41]; @symbol_type<0> = [ResourceId,33,45,55]; ]
+        var ColorLightGray as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 34; @position = 27; initialized = true; @symbol_vardef = [ColorBlue,34,27,36]; @symbol_type<0> = [ResourceId,34,40,50]; ]
+        var ColorBlue as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 35; @position = 27; initialized = true; @symbol_vardef = [ColorRed,35,27,35]; @symbol_type<0> = [ResourceId,35,39,49]; ]
+        var ColorRed as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 36; @position = 27; initialized = true; @symbol_vardef = [ForegroundColorTitle,36,27,47]; @symbol_type<0> = [ResourceId,36,51,61]; ]
+        var ForegroundColorTitle as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 37; @position = 27; initialized = true; @symbol_vardef = [BackgroundColorTitle,37,27,47]; @symbol_type<0> = [ResourceId,37,51,61]; ]
+        var BackgroundColorTitle as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 38; @position = 27; initialized = true; @symbol_vardef = [ColorDarkGray,38,27,40]; @symbol_type<0> = [ResourceId,38,44,54]; ]
+        var ColorDarkGray as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 39; @position = 27; initialized = true; @symbol_vardef = [MilitaryFormatTitle,39,27,46]; @symbol_type<0> = [ResourceId,39,50,60]; ]
+        var MilitaryFormatTitle as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 40; @position = 27; initialized = true; @symbol_vardef = [ColorBlack,40,27,37]; @symbol_type<0> = [ResourceId,40,41,51]; ]
+        var ColorBlack as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 41; @position = 27; initialized = true; @symbol_vardef = [ColorWhite,41,27,37]; @symbol_type<0> = [ResourceId,41,41,51]; ]
+        var ColorWhite as ResourceId;
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 42; @position = 27; initialized = true; @symbol_vardef = [AppName,42,27,34]; @symbol_type<0> = [ResourceId,42,38,48]; ]
+        var AppName as ResourceId;
+    }
+    [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 45; @symbol_moduledef = [Styles,45,11,17]; ]
+    module Styles {
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 45; ]
+        <init> {
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 46; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,46,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 46; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 47; @position = 18; @symbol_constdef = [exclude,47,18,25]; @symbol_type<0> = [Boolean,47,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 50; @symbol_moduledef = [system_size__menu_header,50,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 50; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 51; @position = 18; @symbol_constdef = [width,51,18,23]; @symbol_type<0> = [Number,51,27,33]; ]
+            const width as Number = 454;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 52; @position = 18; @symbol_constdef = [height,52,18,24]; @symbol_type<0> = [Number,52,28,34]; ]
+            const height as Number = 169;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 55; @symbol_moduledef = [system_loc__hint_button_left_bottom,55,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 55; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 56; @position = 18; @symbol_constdef = [x,56,18,19]; @symbol_type<0> = [Number,56,23,29]; ]
+            const x as Number = 15;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 57; @position = 18; @symbol_constdef = [y,57,18,19]; @symbol_type<0> = [Number,57,23,29]; ]
+            const y as Number = 291;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 60; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,60,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 60; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 61; @position = 18; @symbol_constdef = [exclude,61,18,25]; @symbol_type<0> = [Boolean,61,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 64; @symbol_moduledef = [prompt_loc__body_no_title,64,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 64; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 65; @position = 18; @symbol_constdef = [x,65,18,19]; @symbol_type<0> = [Number,65,23,29]; ]
+            const x as Number = 56;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 66; @position = 18; @symbol_constdef = [y,66,18,19]; @symbol_type<0> = [Number,66,23,29]; ]
+            const y as Number = 89;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 69; @symbol_moduledef = [system_icon_dark__about,69,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 69; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 70; @position = 18; @symbol_constdef = [filename,70,18,26]; @symbol_type<0> = [String,70,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__about.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 71; @position = 18; @symbol_constdef = [compress,71,18,26]; @symbol_type<0> = [String,71,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 72; @position = 18; @symbol_constdef = [dithering,72,18,27]; @symbol_type<0> = [String,72,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 73; @position = 18; @symbol_constdef = [automaticPalette,73,18,34]; @symbol_type<0> = [String,73,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 74; @position = 18; @symbol_constdef = [packingFormat,74,18,31]; @symbol_type<0> = [String,74,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 77; @symbol_moduledef = [system_icon_light__question,77,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 77; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 78; @position = 18; @symbol_constdef = [filename,78,18,26]; @symbol_type<0> = [String,78,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__question.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 79; @position = 18; @symbol_constdef = [compress,79,18,26]; @symbol_type<0> = [String,79,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 80; @position = 18; @symbol_constdef = [dithering,80,18,27]; @symbol_type<0> = [String,80,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 81; @position = 18; @symbol_constdef = [automaticPalette,81,18,34]; @symbol_type<0> = [String,81,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 82; @position = 18; @symbol_constdef = [packingFormat,82,18,31]; @symbol_type<0> = [String,82,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 85; @symbol_moduledef = [system_loc__hint_button_left_top,85,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 85; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 86; @position = 18; @symbol_constdef = [exclude,86,18,25]; @symbol_type<0> = [Boolean,86,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 89; @symbol_moduledef = [prompt_font__title,89,15,33]; ]
+        module prompt_font__title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 89; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 90 18 ]
+                symbol [ Graphics %tmp.106 90 34 42 ];
+                %tmp.106 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.107 90 43 62 ];
+                %tmp.107 = getv %tmp.106 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.108 90 63 71 ];
+                %tmp.108 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.109 90 72 92 ];
+                %tmp.109 = getv %tmp.108 :TEXT_JUSTIFY_VCENTER;
+                %tmp.110 = bitor %tmp.107 %tmp.109;
+                putv self :justification %tmp.110;
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 91 18 ]
+                symbol [ Graphics %tmp.111 91 25 33 ];
+                %tmp.111 = getm $.Toybox.Graphics;
+                symbol [ FONT_GLANCE_NUMBER %tmp.112 91 34 52 ];
+                %tmp.112 = getv %tmp.111 :FONT_GLANCE_NUMBER;
+                putv self :font %tmp.112;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 90; @position = 18; @symbol_constdef = [justification,90,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 91; @position = 18; @symbol_constdef = [font,91,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 94; @symbol_moduledef = [system_icon_dark__discard,94,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 94; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 95; @position = 18; @symbol_constdef = [filename,95,18,26]; @symbol_type<0> = [String,95,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__discard.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 96; @position = 18; @symbol_constdef = [compress,96,18,26]; @symbol_type<0> = [String,96,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 97; @position = 18; @symbol_constdef = [dithering,97,18,27]; @symbol_type<0> = [String,97,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 98; @position = 18; @symbol_constdef = [automaticPalette,98,18,34]; @symbol_type<0> = [String,98,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 99; @position = 18; @symbol_constdef = [packingFormat,99,18,31]; @symbol_type<0> = [String,99,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 102; @symbol_moduledef = [system_size__menu_item,102,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 102; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 103; @position = 18; @symbol_constdef = [width,103,18,23]; @symbol_type<0> = [Number,103,27,33]; ]
+            const width as Number = 454;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 104; @position = 18; @symbol_constdef = [height,104,18,24]; @symbol_type<0> = [Number,104,28,34]; ]
+            const height as Number = 116;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 107; @symbol_moduledef = [system_color_dark__text,107,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 107; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 109 18 ]
+                symbol [ Graphics %tmp.113 109 31 39 ];
+                %tmp.113 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.114 109 40 57 ];
+                %tmp.114 = getv %tmp.113 :COLOR_TRANSPARENT;
+                putv self :background %tmp.114;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 108; @position = 18; @symbol_constdef = [color,108,18,23]; @symbol_type<0> = [Number,108,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 109; @position = 18; @symbol_constdef = [background,109,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 112; @symbol_moduledef = [system_icon_destructive__discard,112,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 112; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 113; @position = 18; @symbol_constdef = [filename,113,18,26]; @symbol_type<0> = [String,113,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__discard.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 114; @position = 18; @symbol_constdef = [dithering,114,18,27]; @symbol_type<0> = [String,114,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 115; @position = 18; @symbol_constdef = [packingFormat,115,18,31]; @symbol_type<0> = [String,115,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 118; @symbol_moduledef = [system_icon_dark__hint_action_menu,118,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 118; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 119; @position = 18; @symbol_constdef = [filename,119,18,26]; @symbol_type<0> = [String,119,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 120; @position = 18; @symbol_constdef = [dithering,120,18,27]; @symbol_type<0> = [String,120,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 121; @position = 18; @symbol_constdef = [packingFormat,121,18,31]; @symbol_type<0> = [String,121,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 124; @symbol_moduledef = [prompt_size__title,124,15,33]; ]
+        module prompt_size__title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 124; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 125; @position = 18; @symbol_constdef = [width,125,18,23]; @symbol_type<0> = [Number,125,27,33]; ]
+            const width as Number = 360;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 126; @position = 18; @symbol_constdef = [height,126,18,24]; @symbol_type<0> = [Number,126,28,34]; ]
+            const height as Number = 48;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 129; @symbol_moduledef = [confirmation_font__body,129,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 129; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 130 18 ]
+                symbol [ Graphics %tmp.115 130 34 42 ];
+                %tmp.115 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.116 130 43 62 ];
+                %tmp.116 = getv %tmp.115 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.117 130 63 71 ];
+                %tmp.117 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.118 130 72 92 ];
+                %tmp.118 = getv %tmp.117 :TEXT_JUSTIFY_VCENTER;
+                %tmp.119 = bitor %tmp.116 %tmp.118;
+                putv self :justification %tmp.119;
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 131 18 ]
+                symbol [ Graphics %tmp.120 131 25 33 ];
+                %tmp.120 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.121 131 34 43 ];
+                %tmp.121 = getv %tmp.120 :FONT_TINY;
+                putv self :font %tmp.121;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 130; @position = 18; @symbol_constdef = [justification,130,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 131; @position = 18; @symbol_constdef = [font,131,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 134; @symbol_moduledef = [system_color_dark__background,134,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 134; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 135; @position = 18; @symbol_constdef = [color,135,18,23]; @symbol_type<0> = [Number,135,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 136; @position = 18; @symbol_constdef = [background,136,18,28]; @symbol_type<0> = [Number,136,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 139; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,139,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 139; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 140; @position = 18; @symbol_constdef = [filename,140,18,26]; @symbol_type<0> = [String,140,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__hint_button_left_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 141; @position = 18; @symbol_constdef = [dithering,141,18,27]; @symbol_type<0> = [String,141,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 142; @position = 18; @symbol_constdef = [packingFormat,142,18,31]; @symbol_type<0> = [String,142,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 145; @symbol_moduledef = [system_size__launch_icon,145,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 145; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 146; @position = 18; @symbol_constdef = [scaleX,146,18,24]; @symbol_type<0> = [Number,146,28,34]; ]
+            const scaleX as Number = 65;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 147; @position = 18; @symbol_constdef = [scaleY,147,18,24]; @symbol_type<0> = [Number,147,28,34]; ]
+            const scaleY as Number = 65;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 148; @position = 18; @symbol_constdef = [scaleRelativeTo,148,18,33]; @symbol_type<0> = [String,148,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 151; @symbol_moduledef = [confirmation_input__confirm,151,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 151; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 152 18 ]
+                symbol [ WatchUi %tmp.122 152 27 34 ];
+                %tmp.122 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.123 152 35 44 ];
+                %tmp.123 = getv %tmp.122 :KEY_ENTER;
+                putv self :button %tmp.123;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 152; @position = 18; @symbol_constdef = [button,152,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 155; @symbol_moduledef = [prompt_font__body_with_title,155,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 155; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 156 18 ]
+                symbol [ Graphics %tmp.124 156 34 42 ];
+                %tmp.124 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.125 156 43 62 ];
+                %tmp.125 = getv %tmp.124 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.125;
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 157 18 ]
+                symbol [ Graphics %tmp.126 157 25 33 ];
+                %tmp.126 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.127 157 34 44 ];
+                %tmp.127 = getv %tmp.126 :FONT_XTINY;
+                putv self :font %tmp.127;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 156; @position = 18; @symbol_constdef = [justification,156,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 157; @position = 18; @symbol_constdef = [font,157,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 160; @symbol_moduledef = [confirmation_loc__body,160,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 160; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 161; @position = 18; @symbol_constdef = [x,161,18,19]; @symbol_type<0> = [Number,161,23,29]; ]
+            const x as Number = 70;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 162; @position = 18; @symbol_constdef = [y,162,18,19]; @symbol_type<0> = [Number,162,23,29]; ]
+            const y as Number = 70;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 165; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,165,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 165; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 166; @position = 18; @symbol_constdef = [filename,166,18,26]; @symbol_type<0> = [String,166,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 167; @position = 18; @symbol_constdef = [dithering,167,18,27]; @symbol_type<0> = [String,167,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 168; @position = 18; @symbol_constdef = [packingFormat,168,18,31]; @symbol_type<0> = [String,168,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 171; @symbol_moduledef = [prompt_color_dark__background,171,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 171; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 172; @position = 18; @symbol_constdef = [color,172,18,23]; @symbol_type<0> = [Number,172,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 173; @position = 18; @symbol_constdef = [background,173,18,28]; @symbol_type<0> = [Number,173,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 176; @symbol_moduledef = [system_icon_destructive__hint_action_menu,176,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 176; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 177; @position = 18; @symbol_constdef = [filename,177,18,26]; @symbol_type<0> = [String,177,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 178; @position = 18; @symbol_constdef = [dithering,178,18,27]; @symbol_type<0> = [String,178,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 179; @position = 18; @symbol_constdef = [packingFormat,179,18,31]; @symbol_type<0> = [String,179,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 182; @symbol_moduledef = [system_loc__hint_action_menu,182,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 182; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 183; @position = 18; @symbol_constdef = [x,183,18,19]; @symbol_type<0> = [Number,183,23,29]; ]
+            const x as Number = 353;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 184; @position = 18; @symbol_constdef = [y,184,18,19]; @symbol_type<0> = [Number,184,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 187; @symbol_moduledef = [confirmation_icon__hint_confirm,187,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 187; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 188; @position = 18; @symbol_constdef = [filename,188,18,26]; @symbol_type<0> = [String,188,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 189; @position = 18; @symbol_constdef = [dithering,189,18,27]; @symbol_type<0> = [String,189,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 190; @position = 18; @symbol_constdef = [packingFormat,190,18,31]; @symbol_type<0> = [String,190,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 193; @symbol_moduledef = [system_loc__hint_button_left_middle,193,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 193; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 194; @position = 18; @symbol_constdef = [x,194,18,19]; @symbol_type<0> = [Number,194,23,29]; ]
+            const x as Number = 2;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 195; @position = 18; @symbol_constdef = [y,195,18,19]; @symbol_type<0> = [Number,195,23,29]; ]
+            const y as Number = 181;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 198; @symbol_moduledef = [prompt_size__body_no_title,198,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 198; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 199; @position = 18; @symbol_constdef = [width,199,18,23]; @symbol_type<0> = [Number,199,27,33]; ]
+            const width as Number = 342;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 200; @position = 18; @symbol_constdef = [height,200,18,24]; @symbol_type<0> = [Number,200,28,34]; ]
+            const height as Number = 275;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 203; @symbol_moduledef = [system_icon_light__hint_button_left_top,203,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 203; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 204; @position = 18; @symbol_constdef = [filename,204,18,26]; @symbol_type<0> = [String,204,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__hint_button_left_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 205; @position = 18; @symbol_constdef = [dithering,205,18,27]; @symbol_type<0> = [String,205,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 206; @position = 18; @symbol_constdef = [packingFormat,206,18,31]; @symbol_type<0> = [String,206,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 209; @symbol_moduledef = [prompt_color_light__background,209,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 209; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 210; @position = 18; @symbol_constdef = [color,210,18,23]; @symbol_type<0> = [Number,210,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 211; @position = 18; @symbol_constdef = [background,211,18,28]; @symbol_type<0> = [Number,211,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 214; @symbol_moduledef = [confirmation_input__delete,214,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 214; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 215 18 ]
+                symbol [ WatchUi %tmp.128 215 27 34 ];
+                %tmp.128 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.129 215 35 44 ];
+                %tmp.129 = getv %tmp.128 :KEY_ENTER;
+                putv self :button %tmp.129;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 215; @position = 18; @symbol_constdef = [button,215,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 218; @symbol_moduledef = [system_icon_dark__hint_button_left_top,218,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 218; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 219; @position = 18; @symbol_constdef = [filename,219,18,26]; @symbol_type<0> = [String,219,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__hint_button_left_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 220; @position = 18; @symbol_constdef = [dithering,220,18,27]; @symbol_type<0> = [String,220,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 221; @position = 18; @symbol_constdef = [packingFormat,221,18,31]; @symbol_type<0> = [String,221,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 224; @symbol_moduledef = [system_input__action_menu,224,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 224; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 225 18 ]
+                symbol [ WatchUi %tmp.130 225 27 34 ];
+                %tmp.130 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.131 225 35 44 ];
+                %tmp.131 = getv %tmp.130 :KEY_ENTER;
+                putv self :button %tmp.131;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 225; @position = 18; @symbol_constdef = [button,225,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 228; @symbol_moduledef = [system_icon_light__save,228,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 228; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 229; @position = 18; @symbol_constdef = [filename,229,18,26]; @symbol_type<0> = [String,229,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__save.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 230; @position = 18; @symbol_constdef = [compress,230,18,26]; @symbol_type<0> = [String,230,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 231; @position = 18; @symbol_constdef = [dithering,231,18,27]; @symbol_type<0> = [String,231,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 232; @position = 18; @symbol_constdef = [automaticPalette,232,18,34]; @symbol_type<0> = [String,232,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 233; @position = 18; @symbol_constdef = [packingFormat,233,18,31]; @symbol_type<0> = [String,233,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 236; @symbol_moduledef = [prompt_color_light__body,236,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 236; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 238 18 ]
+                symbol [ Graphics %tmp.132 238 31 39 ];
+                %tmp.132 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.133 238 40 57 ];
+                %tmp.133 = getv %tmp.132 :COLOR_TRANSPARENT;
+                putv self :background %tmp.133;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 237; @position = 18; @symbol_constdef = [color,237,18,23]; @symbol_type<0> = [Number,237,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 238; @position = 18; @symbol_constdef = [background,238,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 241; @symbol_moduledef = [system_loc__subwindow,241,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 241; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 242; @position = 18; @symbol_constdef = [exclude,242,18,25]; @symbol_type<0> = [Boolean,242,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 245; @symbol_moduledef = [system_icon_light__warning,245,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 245; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 246; @position = 18; @symbol_constdef = [filename,246,18,26]; @symbol_type<0> = [String,246,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__warning.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 247; @position = 18; @symbol_constdef = [compress,247,18,26]; @symbol_type<0> = [String,247,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 248; @position = 18; @symbol_constdef = [dithering,248,18,27]; @symbol_type<0> = [String,248,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 249; @position = 18; @symbol_constdef = [automaticPalette,249,18,34]; @symbol_type<0> = [String,249,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 250; @position = 18; @symbol_constdef = [packingFormat,250,18,31]; @symbol_type<0> = [String,250,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 253; @symbol_moduledef = [confirmation_color_light__body,253,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 253; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 255 18 ]
+                symbol [ Graphics %tmp.134 255 31 39 ];
+                %tmp.134 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.135 255 40 57 ];
+                %tmp.135 = getv %tmp.134 :COLOR_TRANSPARENT;
+                putv self :background %tmp.135;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 254; @position = 18; @symbol_constdef = [color,254,18,23]; @symbol_type<0> = [Number,254,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 255; @position = 18; @symbol_constdef = [background,255,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 258; @symbol_moduledef = [confirmation_icon_light__hint_keep,258,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 258; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 259; @position = 18; @symbol_constdef = [filename,259,18,26]; @symbol_type<0> = [String,259,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 260; @position = 18; @symbol_constdef = [dithering,260,18,27]; @symbol_type<0> = [String,260,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 261; @position = 18; @symbol_constdef = [packingFormat,261,18,31]; @symbol_type<0> = [String,261,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 264; @symbol_moduledef = [activity_color_light__background,264,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 264; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 265; @position = 18; @symbol_constdef = [color,265,18,23]; @symbol_type<0> = [Number,265,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 266; @position = 18; @symbol_constdef = [background,266,18,28]; @symbol_type<0> = [Number,266,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 269; @symbol_moduledef = [system_icon_positive__hint_button_right_top,269,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 269; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 270; @position = 18; @symbol_constdef = [filename,270,18,26]; @symbol_type<0> = [String,270,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 271; @position = 18; @symbol_constdef = [dithering,271,18,27]; @symbol_type<0> = [String,271,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 272; @position = 18; @symbol_constdef = [packingFormat,272,18,31]; @symbol_type<0> = [String,272,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 275; @symbol_moduledef = [system_size__screen,275,15,34]; ]
+        module system_size__screen {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 275; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 276; @position = 18; @symbol_constdef = [width,276,18,23]; @symbol_type<0> = [Number,276,27,33]; ]
+            const width as Number = 454;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 277; @position = 18; @symbol_constdef = [height,277,18,24]; @symbol_type<0> = [Number,277,28,34]; ]
+            const height as Number = 454;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 280; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,280,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 280; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 281; @position = 18; @symbol_constdef = [filename,281,18,26]; @symbol_type<0> = [String,281,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 282; @position = 18; @symbol_constdef = [dithering,282,18,27]; @symbol_type<0> = [String,282,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [packingFormat,283,18,31]; @symbol_type<0> = [String,283,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 286; @symbol_moduledef = [system_color_light__background,286,15,45]; ]
+        module system_color_light__background {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 286; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 287; @position = 18; @symbol_constdef = [color,287,18,23]; @symbol_type<0> = [Number,287,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 288; @position = 18; @symbol_constdef = [background,288,18,28]; @symbol_type<0> = [Number,288,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 291; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,291,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 291; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 292; @position = 18; @symbol_constdef = [filename,292,18,26]; @symbol_type<0> = [String,292,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 293; @position = 18; @symbol_constdef = [dithering,293,18,27]; @symbol_type<0> = [String,293,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 294; @position = 18; @symbol_constdef = [packingFormat,294,18,31]; @symbol_type<0> = [String,294,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 297; @symbol_moduledef = [confirmation_loc__hint_confirm,297,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 297; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 298; @position = 18; @symbol_constdef = [x,298,18,19]; @symbol_type<0> = [Number,298,23,29]; ]
+            const x as Number = 353;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 299; @position = 18; @symbol_constdef = [y,299,18,19]; @symbol_type<0> = [Number,299,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 302; @symbol_moduledef = [activity_color_dark__text,302,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 302; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 304 18 ]
+                symbol [ Graphics %tmp.136 304 31 39 ];
+                %tmp.136 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.137 304 40 57 ];
+                %tmp.137 = getv %tmp.136 :COLOR_TRANSPARENT;
+                putv self :background %tmp.137;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 303; @position = 18; @symbol_constdef = [color,303,18,23]; @symbol_type<0> = [Number,303,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 304; @position = 18; @symbol_constdef = [background,304,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 307; @symbol_moduledef = [confirmation_input__keep,307,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 307; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 308 18 ]
+                symbol [ WatchUi %tmp.138 308 27 34 ];
+                %tmp.138 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.139 308 35 43 ];
+                %tmp.139 = getv %tmp.138 :KEY_DOWN;
+                putv self :button %tmp.139;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 308; @position = 18; @symbol_constdef = [button,308,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 311; @symbol_moduledef = [prompt_loc__body_with_title,311,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 311; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 312; @position = 18; @symbol_constdef = [x,312,18,19]; @symbol_type<0> = [Number,312,23,29]; ]
+            const x as Number = 58;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 313; @position = 18; @symbol_constdef = [y,313,18,19]; @symbol_type<0> = [Number,313,23,29]; ]
+            const y as Number = 203;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 316; @symbol_moduledef = [system_icon_dark__search,316,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 316; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 317; @position = 18; @symbol_constdef = [filename,317,18,26]; @symbol_type<0> = [String,317,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__search.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 318; @position = 18; @symbol_constdef = [compress,318,18,26]; @symbol_type<0> = [String,318,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 319; @position = 18; @symbol_constdef = [dithering,319,18,27]; @symbol_type<0> = [String,319,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 320; @position = 18; @symbol_constdef = [automaticPalette,320,18,34]; @symbol_type<0> = [String,320,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 321; @position = 18; @symbol_constdef = [packingFormat,321,18,31]; @symbol_type<0> = [String,321,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 324; @symbol_moduledef = [activity_color_light__text,324,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 324; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 326 18 ]
+                symbol [ Graphics %tmp.140 326 31 39 ];
+                %tmp.140 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.141 326 40 57 ];
+                %tmp.141 = getv %tmp.140 :COLOR_TRANSPARENT;
+                putv self :background %tmp.141;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 325; @position = 18; @symbol_constdef = [color,325,18,23]; @symbol_type<0> = [Number,325,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 326; @position = 18; @symbol_constdef = [background,326,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 329; @symbol_moduledef = [confirmation_icon__hint_keep,329,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 329; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 330; @position = 18; @symbol_constdef = [filename,330,18,26]; @symbol_type<0> = [String,330,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 331; @position = 18; @symbol_constdef = [dithering,331,18,27]; @symbol_type<0> = [String,331,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 332; @position = 18; @symbol_constdef = [packingFormat,332,18,31]; @symbol_type<0> = [String,332,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 335; @symbol_moduledef = [system_icon_dark__save,335,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 335; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 336; @position = 18; @symbol_constdef = [filename,336,18,26]; @symbol_type<0> = [String,336,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__save.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 337; @position = 18; @symbol_constdef = [compress,337,18,26]; @symbol_type<0> = [String,337,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 338; @position = 18; @symbol_constdef = [dithering,338,18,27]; @symbol_type<0> = [String,338,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 339; @position = 18; @symbol_constdef = [automaticPalette,339,18,34]; @symbol_type<0> = [String,339,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 340; @position = 18; @symbol_constdef = [packingFormat,340,18,31]; @symbol_type<0> = [String,340,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 343; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,343,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 343; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 344; @position = 18; @symbol_constdef = [filename,344,18,26]; @symbol_type<0> = [String,344,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__hint_button_left_middle.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 345; @position = 18; @symbol_constdef = [dithering,345,18,27]; @symbol_type<0> = [String,345,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 346; @position = 18; @symbol_constdef = [packingFormat,346,18,31]; @symbol_type<0> = [String,346,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 349; @symbol_moduledef = [system_icon_light__search,349,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 349; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 350; @position = 18; @symbol_constdef = [filename,350,18,26]; @symbol_type<0> = [String,350,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__search.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 351; @position = 18; @symbol_constdef = [compress,351,18,26]; @symbol_type<0> = [String,351,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 352; @position = 18; @symbol_constdef = [dithering,352,18,27]; @symbol_type<0> = [String,352,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 353; @position = 18; @symbol_constdef = [automaticPalette,353,18,34]; @symbol_type<0> = [String,353,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 354; @position = 18; @symbol_constdef = [packingFormat,354,18,31]; @symbol_type<0> = [String,354,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 357; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,357,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 357; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 358; @position = 18; @symbol_constdef = [filename,358,18,26]; @symbol_type<0> = [String,358,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 359; @position = 18; @symbol_constdef = [dithering,359,18,27]; @symbol_type<0> = [String,359,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 360; @position = 18; @symbol_constdef = [packingFormat,360,18,31]; @symbol_type<0> = [String,360,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 363; @symbol_moduledef = [system_icon_positive__hint_button_left_top,363,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 363; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 364; @position = 18; @symbol_constdef = [filename,364,18,26]; @symbol_type<0> = [String,364,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_positive__hint_button_left_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 365; @position = 18; @symbol_constdef = [dithering,365,18,27]; @symbol_type<0> = [String,365,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 366; @position = 18; @symbol_constdef = [packingFormat,366,18,31]; @symbol_type<0> = [String,366,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 369; @symbol_moduledef = [system_loc__hint_button_right_bottom,369,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 369; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 370; @position = 18; @symbol_constdef = [x,370,18,19]; @symbol_type<0> = [Number,370,23,29]; ]
+            const x as Number = 353;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 371; @position = 18; @symbol_constdef = [y,371,18,19]; @symbol_type<0> = [Number,371,23,29]; ]
+            const y as Number = 291;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 374; @symbol_moduledef = [confirmation_icon_dark__hint_reject,374,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 374; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 375; @position = 18; @symbol_constdef = [filename,375,18,26]; @symbol_type<0> = [String,375,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 376; @position = 18; @symbol_constdef = [dithering,376,18,27]; @symbol_type<0> = [String,376,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 377; @position = 18; @symbol_constdef = [packingFormat,377,18,31]; @symbol_type<0> = [String,377,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 380; @symbol_moduledef = [confirmation_color_dark__body,380,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 380; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 382 18 ]
+                symbol [ Graphics %tmp.142 382 31 39 ];
+                %tmp.142 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.143 382 40 57 ];
+                %tmp.143 = getv %tmp.142 :COLOR_TRANSPARENT;
+                putv self :background %tmp.143;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 381; @position = 18; @symbol_constdef = [color,381,18,23]; @symbol_type<0> = [Number,381,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 382; @position = 18; @symbol_constdef = [background,382,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 385; @symbol_moduledef = [confirmation_icon_light__hint_confirm,385,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 385; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 386; @position = 18; @symbol_constdef = [filename,386,18,26]; @symbol_type<0> = [String,386,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 387; @position = 18; @symbol_constdef = [dithering,387,18,27]; @symbol_type<0> = [String,387,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 388; @position = 18; @symbol_constdef = [packingFormat,388,18,31]; @symbol_type<0> = [String,388,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 391; @symbol_moduledef = [prompt_color_dark__title,391,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 391; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 393 18 ]
+                symbol [ Graphics %tmp.144 393 31 39 ];
+                %tmp.144 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.145 393 40 57 ];
+                %tmp.145 = getv %tmp.144 :COLOR_TRANSPARENT;
+                putv self :background %tmp.145;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 392; @position = 18; @symbol_constdef = [color,392,18,23]; @symbol_type<0> = [Number,392,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 393; @position = 18; @symbol_constdef = [background,393,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 396; @symbol_moduledef = [system_icon_destructive__cancel,396,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 396; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 397; @position = 18; @symbol_constdef = [filename,397,18,26]; @symbol_type<0> = [String,397,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__cancel.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 398; @position = 18; @symbol_constdef = [dithering,398,18,27]; @symbol_type<0> = [String,398,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 399; @position = 18; @symbol_constdef = [packingFormat,399,18,31]; @symbol_type<0> = [String,399,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 402; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,402,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 402; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 403; @position = 18; @symbol_constdef = [filename,403,18,26]; @symbol_type<0> = [String,403,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 404; @position = 18; @symbol_constdef = [dithering,404,18,27]; @symbol_type<0> = [String,404,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 405; @position = 18; @symbol_constdef = [packingFormat,405,18,31]; @symbol_type<0> = [String,405,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 408; @symbol_moduledef = [prompt_loc__title,408,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 408; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 409; @position = 18; @symbol_constdef = [x,409,18,19]; @symbol_type<0> = [Number,409,23,29]; ]
+            const x as Number = 47;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 410; @position = 18; @symbol_constdef = [y,410,18,19]; @symbol_type<0> = [Number,410,23,29]; ]
+            const y as Number = 101;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 413; @symbol_moduledef = [confirmation_font_enhanced_readability__body,413,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 413; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 414; @position = 18; @symbol_constdef = [exclude,414,18,25]; @symbol_type<0> = [Boolean,414,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 417; @symbol_moduledef = [prompt_color_light__title,417,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 417; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 419 18 ]
+                symbol [ Graphics %tmp.146 419 31 39 ];
+                %tmp.146 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.147 419 40 57 ];
+                %tmp.147 = getv %tmp.146 :COLOR_TRANSPARENT;
+                putv self :background %tmp.147;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 418; @position = 18; @symbol_constdef = [color,418,18,23]; @symbol_type<0> = [Number,418,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 419; @position = 18; @symbol_constdef = [background,419,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 422; @symbol_moduledef = [system_icon_dark__hint_button_right_top,422,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 422; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 423; @position = 18; @symbol_constdef = [filename,423,18,26]; @symbol_type<0> = [String,423,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 424; @position = 18; @symbol_constdef = [dithering,424,18,27]; @symbol_type<0> = [String,424,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 425; @position = 18; @symbol_constdef = [packingFormat,425,18,31]; @symbol_type<0> = [String,425,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 428; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,428,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 428; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 429; @position = 18; @symbol_constdef = [filename,429,18,26]; @symbol_type<0> = [String,429,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__hint_button_left_middle.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 430; @position = 18; @symbol_constdef = [dithering,430,18,27]; @symbol_type<0> = [String,430,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 431; @position = 18; @symbol_constdef = [packingFormat,431,18,31]; @symbol_type<0> = [String,431,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 434; @symbol_moduledef = [confirmation_icon_dark__hint_keep,434,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 434; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 435; @position = 18; @symbol_constdef = [filename,435,18,26]; @symbol_type<0> = [String,435,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 436; @position = 18; @symbol_constdef = [dithering,436,18,27]; @symbol_type<0> = [String,436,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 437; @position = 18; @symbol_constdef = [packingFormat,437,18,31]; @symbol_type<0> = [String,437,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 440; @symbol_moduledef = [system_icon_light__cancel,440,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 440; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 441; @position = 18; @symbol_constdef = [filename,441,18,26]; @symbol_type<0> = [String,441,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__cancel.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 442; @position = 18; @symbol_constdef = [compress,442,18,26]; @symbol_type<0> = [String,442,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 443; @position = 18; @symbol_constdef = [dithering,443,18,27]; @symbol_type<0> = [String,443,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 444; @position = 18; @symbol_constdef = [automaticPalette,444,18,34]; @symbol_type<0> = [String,444,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 445; @position = 18; @symbol_constdef = [packingFormat,445,18,31]; @symbol_type<0> = [String,445,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 448; @symbol_moduledef = [confirmation_icon_light__hint_reject,448,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 448; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 449; @position = 18; @symbol_constdef = [filename,449,18,26]; @symbol_type<0> = [String,449,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 450; @position = 18; @symbol_constdef = [dithering,450,18,27]; @symbol_type<0> = [String,450,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 451; @position = 18; @symbol_constdef = [packingFormat,451,18,31]; @symbol_type<0> = [String,451,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 454; @symbol_moduledef = [system_icon_light__about,454,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 454; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 455; @position = 18; @symbol_constdef = [filename,455,18,26]; @symbol_type<0> = [String,455,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__about.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 456; @position = 18; @symbol_constdef = [compress,456,18,26]; @symbol_type<0> = [String,456,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 457; @position = 18; @symbol_constdef = [dithering,457,18,27]; @symbol_type<0> = [String,457,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 458; @position = 18; @symbol_constdef = [automaticPalette,458,18,34]; @symbol_type<0> = [String,458,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 459; @position = 18; @symbol_constdef = [packingFormat,459,18,31]; @symbol_type<0> = [String,459,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 462; @symbol_moduledef = [system_size__toast_icon,462,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 462; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 463; @position = 18; @symbol_constdef = [scaleX,463,18,24]; @symbol_type<0> = [Number,463,28,34]; ]
+            const scaleX as Number = 59;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 464; @position = 18; @symbol_constdef = [scaleY,464,18,24]; @symbol_type<0> = [Number,464,28,34]; ]
+            const scaleY as Number = 59;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 465; @position = 18; @symbol_constdef = [scaleRelativeTo,465,18,33]; @symbol_type<0> = [String,465,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 468; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,468,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 468; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 469; @position = 18; @symbol_constdef = [exclude,469,18,25]; @symbol_type<0> = [Boolean,469,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 472; @symbol_moduledef = [confirmation_icon__hint_reject,472,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 472; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 473; @position = 18; @symbol_constdef = [filename,473,18,26]; @symbol_type<0> = [String,473,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 474; @position = 18; @symbol_constdef = [dithering,474,18,27]; @symbol_type<0> = [String,474,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 475; @position = 18; @symbol_constdef = [packingFormat,475,18,31]; @symbol_type<0> = [String,475,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 478; @symbol_moduledef = [system_icon_light__hint_action_menu,478,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 478; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 479; @position = 18; @symbol_constdef = [filename,479,18,26]; @symbol_type<0> = [String,479,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 480; @position = 18; @symbol_constdef = [dithering,480,18,27]; @symbol_type<0> = [String,480,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 481; @position = 18; @symbol_constdef = [packingFormat,481,18,31]; @symbol_type<0> = [String,481,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 484; @symbol_moduledef = [system_icon_light__hint_button_right_middle,484,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 484; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 485; @position = 18; @symbol_constdef = [exclude,485,18,25]; @symbol_type<0> = [Boolean,485,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 488; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,488,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 488; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 489; @position = 18; @symbol_constdef = [exclude,489,18,25]; @symbol_type<0> = [Boolean,489,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 492; @symbol_moduledef = [confirmation_loc__hint_reject,492,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 492; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 493; @position = 18; @symbol_constdef = [x,493,18,19]; @symbol_type<0> = [Number,493,23,29]; ]
+            const x as Number = 15;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 494; @position = 18; @symbol_constdef = [y,494,18,19]; @symbol_type<0> = [Number,494,23,29]; ]
+            const y as Number = 291;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 497; @symbol_moduledef = [confirmation_icon_dark__hint_delete,497,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 497; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 498; @position = 18; @symbol_constdef = [filename,498,18,26]; @symbol_type<0> = [String,498,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 499; @position = 18; @symbol_constdef = [dithering,499,18,27]; @symbol_type<0> = [String,499,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 500; @position = 18; @symbol_constdef = [packingFormat,500,18,31]; @symbol_type<0> = [String,500,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 503; @symbol_moduledef = [activity_color_dark__background,503,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 503; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 504; @position = 18; @symbol_constdef = [color,504,18,23]; @symbol_type<0> = [Number,504,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 505; @position = 18; @symbol_constdef = [background,505,18,28]; @symbol_type<0> = [Number,505,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 508; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,508,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 508; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 509; @position = 18; @symbol_constdef = [filename,509,18,26]; @symbol_type<0> = [String,509,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 510; @position = 18; @symbol_constdef = [dithering,510,18,27]; @symbol_type<0> = [String,510,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 511; @position = 18; @symbol_constdef = [packingFormat,511,18,31]; @symbol_type<0> = [String,511,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 514; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,514,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 514; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 515; @position = 18; @symbol_constdef = [filename,515,18,26]; @symbol_type<0> = [String,515,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_positive__hint_button_left_middle.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 516; @position = 18; @symbol_constdef = [dithering,516,18,27]; @symbol_type<0> = [String,516,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 517; @position = 18; @symbol_constdef = [packingFormat,517,18,31]; @symbol_type<0> = [String,517,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 520; @symbol_moduledef = [system_size__menu_icon,520,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 520; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 521; @position = 18; @symbol_constdef = [scaleX,521,18,24]; @symbol_type<0> = [Number,521,28,34]; ]
+            const scaleX as Number = 74;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 522; @position = 18; @symbol_constdef = [scaleY,522,18,24]; @symbol_type<0> = [Number,522,28,34]; ]
+            const scaleY as Number = 114;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 523; @position = 18; @symbol_constdef = [scaleRelativeTo,523,18,33]; @symbol_type<0> = [String,523,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 526; @symbol_moduledef = [system_icon_destructive__warning,526,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 526; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 527; @position = 18; @symbol_constdef = [filename,527,18,26]; @symbol_type<0> = [String,527,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_destructive__warning.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 528; @position = 18; @symbol_constdef = [dithering,528,18,27]; @symbol_type<0> = [String,528,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 529; @position = 18; @symbol_constdef = [packingFormat,529,18,31]; @symbol_type<0> = [String,529,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 532; @symbol_moduledef = [system_loc__hint_button_right_middle,532,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 532; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 533; @position = 18; @symbol_constdef = [exclude,533,18,25]; @symbol_type<0> = [Boolean,533,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 536; @symbol_moduledef = [system_icon_dark__cancel,536,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 536; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 537; @position = 18; @symbol_constdef = [filename,537,18,26]; @symbol_type<0> = [String,537,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__cancel.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 538; @position = 18; @symbol_constdef = [compress,538,18,26]; @symbol_type<0> = [String,538,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 539; @position = 18; @symbol_constdef = [dithering,539,18,27]; @symbol_type<0> = [String,539,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 540; @position = 18; @symbol_constdef = [automaticPalette,540,18,34]; @symbol_type<0> = [String,540,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 541; @position = 18; @symbol_constdef = [packingFormat,541,18,31]; @symbol_type<0> = [String,541,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 544; @symbol_moduledef = [prompt_size__body_with_title,544,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 544; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 545; @position = 18; @symbol_constdef = [width,545,18,23]; @symbol_type<0> = [Number,545,27,33]; ]
+            const width as Number = 338;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 546; @position = 18; @symbol_constdef = [height,546,18,24]; @symbol_type<0> = [Number,546,28,34]; ]
+            const height as Number = 173;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 549; @symbol_moduledef = [system_loc__hint_button_right_top,549,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 549; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 550; @position = 18; @symbol_constdef = [x,550,18,19]; @symbol_type<0> = [Number,550,23,29]; ]
+            const x as Number = 353;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 551; @position = 18; @symbol_constdef = [y,551,18,19]; @symbol_type<0> = [Number,551,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 554; @symbol_moduledef = [system_color_light__text,554,15,39]; ]
+        module system_color_light__text {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 554; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 556 18 ]
+                symbol [ Graphics %tmp.148 556 31 39 ];
+                %tmp.148 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.149 556 40 57 ];
+                %tmp.149 = getv %tmp.148 :COLOR_TRANSPARENT;
+                putv self :background %tmp.149;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 555; @position = 18; @symbol_constdef = [color,555,18,23]; @symbol_type<0> = [Number,555,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 556; @position = 18; @symbol_constdef = [background,556,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 559; @symbol_moduledef = [system_icon_light__check,559,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 559; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 560; @position = 18; @symbol_constdef = [filename,560,18,26]; @symbol_type<0> = [String,560,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__check.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 561; @position = 18; @symbol_constdef = [compress,561,18,26]; @symbol_type<0> = [String,561,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 562; @position = 18; @symbol_constdef = [dithering,562,18,27]; @symbol_type<0> = [String,562,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 563; @position = 18; @symbol_constdef = [automaticPalette,563,18,34]; @symbol_type<0> = [String,563,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 564; @position = 18; @symbol_constdef = [packingFormat,564,18,31]; @symbol_type<0> = [String,564,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 567; @symbol_moduledef = [confirmation_input__reject,567,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 567; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 568 18 ]
+                symbol [ WatchUi %tmp.150 568 27 34 ];
+                %tmp.150 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.151 568 35 43 ];
+                %tmp.151 = getv %tmp.150 :KEY_DOWN;
+                putv self :button %tmp.151;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 568; @position = 18; @symbol_constdef = [button,568,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 571; @symbol_moduledef = [system_icon_light__revert,571,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 571; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 572; @position = 18; @symbol_constdef = [filename,572,18,26]; @symbol_type<0> = [String,572,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__revert.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 573; @position = 18; @symbol_constdef = [compress,573,18,26]; @symbol_type<0> = [String,573,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 574; @position = 18; @symbol_constdef = [dithering,574,18,27]; @symbol_type<0> = [String,574,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 575; @position = 18; @symbol_constdef = [automaticPalette,575,18,34]; @symbol_type<0> = [String,575,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 576; @position = 18; @symbol_constdef = [packingFormat,576,18,31]; @symbol_type<0> = [String,576,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 579; @symbol_moduledef = [system_size__subwindow,579,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 579; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 580; @position = 18; @symbol_constdef = [exclude,580,18,25]; @symbol_type<0> = [Boolean,580,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 583; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,583,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 583; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 584; @position = 18; @symbol_constdef = [filename,584,18,26]; @symbol_type<0> = [String,584,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_positive__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 585; @position = 18; @symbol_constdef = [dithering,585,18,27]; @symbol_type<0> = [String,585,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 586; @position = 18; @symbol_constdef = [packingFormat,586,18,31]; @symbol_type<0> = [String,586,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 589; @symbol_moduledef = [system_icon_dark__check,589,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 589; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 590; @position = 18; @symbol_constdef = [filename,590,18,26]; @symbol_type<0> = [String,590,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__check.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 591; @position = 18; @symbol_constdef = [compress,591,18,26]; @symbol_type<0> = [String,591,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 592; @position = 18; @symbol_constdef = [dithering,592,18,27]; @symbol_type<0> = [String,592,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 593; @position = 18; @symbol_constdef = [automaticPalette,593,18,34]; @symbol_type<0> = [String,593,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 594; @position = 18; @symbol_constdef = [packingFormat,594,18,31]; @symbol_type<0> = [String,594,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 597; @symbol_moduledef = [confirmation_loc__hint_keep,597,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 597; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 598; @position = 18; @symbol_constdef = [x,598,18,19]; @symbol_type<0> = [Number,598,23,29]; ]
+            const x as Number = 15;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 599; @position = 18; @symbol_constdef = [y,599,18,19]; @symbol_type<0> = [Number,599,23,29]; ]
+            const y as Number = 291;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 602; @symbol_moduledef = [confirmation_loc__hint_delete,602,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 602; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 603; @position = 18; @symbol_constdef = [x,603,18,19]; @symbol_type<0> = [Number,603,23,29]; ]
+            const x as Number = 353;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 604; @position = 18; @symbol_constdef = [y,604,18,19]; @symbol_type<0> = [Number,604,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 607; @symbol_moduledef = [system_icon_positive__hint_action_menu,607,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 607; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 608; @position = 18; @symbol_constdef = [filename,608,18,26]; @symbol_type<0> = [String,608,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 609; @position = 18; @symbol_constdef = [dithering,609,18,27]; @symbol_type<0> = [String,609,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 610; @position = 18; @symbol_constdef = [packingFormat,610,18,31]; @symbol_type<0> = [String,610,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 613; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,613,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 613; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 614; @position = 18; @symbol_constdef = [exclude,614,18,25]; @symbol_type<0> = [Boolean,614,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 617; @symbol_moduledef = [system_icon_light__hint_button_left_middle,617,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 617; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 618; @position = 18; @symbol_constdef = [filename,618,18,26]; @symbol_type<0> = [String,618,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__hint_button_left_middle.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 619; @position = 18; @symbol_constdef = [dithering,619,18,27]; @symbol_type<0> = [String,619,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 620; @position = 18; @symbol_constdef = [packingFormat,620,18,31]; @symbol_type<0> = [String,620,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 623; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,623,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 623; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 624; @position = 18; @symbol_constdef = [filename,624,18,26]; @symbol_type<0> = [String,624,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 625; @position = 18; @symbol_constdef = [dithering,625,18,27]; @symbol_type<0> = [String,625,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 626; @position = 18; @symbol_constdef = [packingFormat,626,18,31]; @symbol_type<0> = [String,626,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 629; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,629,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 629; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 630; @position = 18; @symbol_constdef = [filename,630,18,26]; @symbol_type<0> = [String,630,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_positive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 631; @position = 18; @symbol_constdef = [dithering,631,18,27]; @symbol_type<0> = [String,631,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 632; @position = 18; @symbol_constdef = [packingFormat,632,18,31]; @symbol_type<0> = [String,632,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 635; @symbol_moduledef = [system_icon_dark__revert,635,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 635; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 636; @position = 18; @symbol_constdef = [filename,636,18,26]; @symbol_type<0> = [String,636,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__revert.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 637; @position = 18; @symbol_constdef = [compress,637,18,26]; @symbol_type<0> = [String,637,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 638; @position = 18; @symbol_constdef = [dithering,638,18,27]; @symbol_type<0> = [String,638,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 639; @position = 18; @symbol_constdef = [automaticPalette,639,18,34]; @symbol_type<0> = [String,639,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 640; @position = 18; @symbol_constdef = [packingFormat,640,18,31]; @symbol_type<0> = [String,640,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 643; @symbol_moduledef = [confirmation_icon_light__hint_delete,643,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 643; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 644; @position = 18; @symbol_constdef = [filename,644,18,26]; @symbol_type<0> = [String,644,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 645; @position = 18; @symbol_constdef = [dithering,645,18,27]; @symbol_type<0> = [String,645,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 646; @position = 18; @symbol_constdef = [packingFormat,646,18,31]; @symbol_type<0> = [String,646,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 649; @symbol_moduledef = [system_icon_dark__question,649,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 649; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 650; @position = 18; @symbol_constdef = [filename,650,18,26]; @symbol_type<0> = [String,650,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__question.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 651; @position = 18; @symbol_constdef = [compress,651,18,26]; @symbol_type<0> = [String,651,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 652; @position = 18; @symbol_constdef = [dithering,652,18,27]; @symbol_type<0> = [String,652,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 653; @position = 18; @symbol_constdef = [automaticPalette,653,18,34]; @symbol_type<0> = [String,653,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 654; @position = 18; @symbol_constdef = [packingFormat,654,18,31]; @symbol_type<0> = [String,654,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 657; @symbol_moduledef = [system_icon_light__discard,657,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 657; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 658; @position = 18; @symbol_constdef = [filename,658,18,26]; @symbol_type<0> = [String,658,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__discard.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 659; @position = 18; @symbol_constdef = [compress,659,18,26]; @symbol_type<0> = [String,659,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 660; @position = 18; @symbol_constdef = [dithering,660,18,27]; @symbol_type<0> = [String,660,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 661; @position = 18; @symbol_constdef = [automaticPalette,661,18,34]; @symbol_type<0> = [String,661,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 662; @position = 18; @symbol_constdef = [packingFormat,662,18,31]; @symbol_type<0> = [String,662,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 665; @symbol_moduledef = [device_info,665,15,26]; ]
+        module device_info {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 665; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 667 18 ]
+                symbol [ Toybox %tmp.153 667 32 38 ];
+                %tmp.153 = getv ? :Toybox;
+                symbol [ System %tmp.154 667 39 45 ];
+                %tmp.154 = getv %tmp.153 :System;
+                symbol [ SCREEN_SHAPE_ROUND %tmp.155 667 46 64 ];
+                %tmp.155 = getv %tmp.154 :SCREEN_SHAPE_ROUND;
+                putv self :screenShape %tmp.155;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 666; @position = 18; @symbol_constdef = [screenWidth,666,18,29]; @symbol_type<0> = [Number,666,33,39]; ]
+            const screenWidth as Number = 454;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 667; @position = 18; @symbol_constdef = [screenShape,667,18,29]; ]
+            const screenShape;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 668; @position = 18; @symbol_constdef = [hasNightMode,668,18,30]; @symbol_type<0> = [Boolean,668,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 669; @position = 18; @symbol_constdef = [hasGpu,669,18,24]; @symbol_type<0> = [Boolean,669,28,35]; ]
+            const hasGpu as Boolean = true;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 670; @position = 18; @symbol_constdef = [screenHeight,670,18,30]; @symbol_type<0> = [Number,670,34,40]; ]
+            const screenHeight as Number = 454;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 671; @position = 18; @symbol_constdef = [hasTouchScreen,671,18,32]; @symbol_type<0> = [Boolean,671,36,43]; ]
+            const hasTouchScreen as Boolean = true;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 672; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,672,18,44]; @symbol_type<0> = [Boolean,672,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 675; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,675,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 675; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 676; @position = 18; @symbol_constdef = [filename,676,18,26]; @symbol_type<0> = [String,676,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 677; @position = 18; @symbol_constdef = [dithering,677,18,27]; @symbol_type<0> = [String,677,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 678; @position = 18; @symbol_constdef = [packingFormat,678,18,31]; @symbol_type<0> = [String,678,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 681; @symbol_moduledef = [prompt_font__body_no_title,681,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 681; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 682 18 ]
+                symbol [ Graphics %tmp.156 682 34 42 ];
+                %tmp.156 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.157 682 43 62 ];
+                %tmp.157 = getv %tmp.156 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.158 682 63 71 ];
+                %tmp.158 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.159 682 72 92 ];
+                %tmp.159 = getv %tmp.158 :TEXT_JUSTIFY_VCENTER;
+                %tmp.160 = bitor %tmp.157 %tmp.159;
+                putv self :justification %tmp.160;
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 683 18 ]
+                symbol [ Graphics %tmp.161 683 25 33 ];
+                %tmp.161 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.162 683 34 44 ];
+                %tmp.162 = getv %tmp.161 :FONT_XTINY;
+                putv self :font %tmp.162;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 682; @position = 18; @symbol_constdef = [justification,682,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 683; @position = 18; @symbol_constdef = [font,683,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 686; @symbol_moduledef = [prompt_size__title_icon,686,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 686; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 687; @position = 18; @symbol_constdef = [scaleX,687,18,24]; @symbol_type<0> = [Float,687,28,33]; ]
+            const scaleX as Float = 0.15;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 688; @position = 18; @symbol_constdef = [scaleRelativeTo,688,18,33]; @symbol_type<0> = [String,688,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 691; @symbol_moduledef = [system_icon_dark__warning,691,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 691; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 692; @position = 18; @symbol_constdef = [filename,692,18,26]; @symbol_type<0> = [String,692,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_dark__warning.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 693; @position = 18; @symbol_constdef = [compress,693,18,26]; @symbol_type<0> = [String,693,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 694; @position = 18; @symbol_constdef = [dithering,694,18,27]; @symbol_type<0> = [String,694,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 695; @position = 18; @symbol_constdef = [automaticPalette,695,18,34]; @symbol_type<0> = [String,695,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 696; @position = 18; @symbol_constdef = [packingFormat,696,18,31]; @symbol_type<0> = [String,696,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 699; @symbol_moduledef = [prompt_loc__title_icon,699,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 699; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 700; @position = 18; @symbol_constdef = [x,700,18,19]; @symbol_type<0> = [Number,700,23,29]; ]
+            const x as Number = 227;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 701; @position = 18; @symbol_constdef = [y,701,18,19]; @symbol_type<0> = [Number,701,23,29]; ]
+            const y as Number = 148;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 702; @position = 18; @symbol_constdef = [horizontalJustification,702,18,41]; @symbol_type<0> = [String,702,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 703; @position = 18; @symbol_constdef = [verticalJustification,703,18,39]; @symbol_type<0> = [String,703,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 706; @symbol_moduledef = [prompt_font_enhanced_readability__title,706,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 706; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 707; @position = 18; @symbol_constdef = [exclude,707,18,25]; @symbol_type<0> = [Boolean,707,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 710; @symbol_moduledef = [prompt_color_dark__body,710,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 710; ]
+            <init> {
+[ "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen" 712 18 ]
+                symbol [ Graphics %tmp.163 712 31 39 ];
+                %tmp.163 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.164 712 40 57 ];
+                %tmp.164 = getv %tmp.163 :COLOR_TRANSPARENT;
+                putv self :background %tmp.164;
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 711; @position = 18; @symbol_constdef = [color,711,18,23]; @symbol_type<0> = [Number,711,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 712; @position = 18; @symbol_constdef = [background,712,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 715; @symbol_moduledef = [confirmation_icon__hint_delete,715,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 715; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 716; @position = 18; @symbol_constdef = [filename,716,18,26]; @symbol_type<0> = [String,716,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 717; @position = 18; @symbol_constdef = [dithering,717,18,27]; @symbol_type<0> = [String,717,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 718; @position = 18; @symbol_constdef = [packingFormat,718,18,31]; @symbol_type<0> = [String,718,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 721; @symbol_moduledef = [system_icon_light__hint_button_right_top,721,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 721; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 722; @position = 18; @symbol_constdef = [filename,722,18,26]; @symbol_type<0> = [String,722,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_light__hint_button_right_top.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 723; @position = 18; @symbol_constdef = [dithering,723,18,27]; @symbol_type<0> = [String,723,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 724; @position = 18; @symbol_constdef = [packingFormat,724,18,31]; @symbol_type<0> = [String,724,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 727; @symbol_moduledef = [confirmation_size__body,727,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 727; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 728; @position = 18; @symbol_constdef = [width,728,18,23]; @symbol_type<0> = [Number,728,27,33]; ]
+            const width as Number = 313;
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 729; @position = 18; @symbol_constdef = [height,729,18,24]; @symbol_type<0> = [Number,729,28,34]; ]
+            const height as Number = 313;
+        }
+        [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 732; @symbol_moduledef = [system_icon_positive__check,732,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 732; ]
+            <init> {
+            }
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 733; @position = 18; @symbol_constdef = [filename,733,18,26]; @symbol_type<0> = [String,733,30,36]; ]
+            const filename as String = "C:\\Users\\staff\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fenix847mm\\system_icon_positive__check.svg";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 734; @position = 18; @symbol_constdef = [dithering,734,18,27]; @symbol_type<0> = [String,734,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 735; @position = 18; @symbol_constdef = [packingFormat,735,18,31]; @symbol_type<0> = [String,735,35,41]; ]
+            const packingFormat as String = "png";
+        }
+    }
+}
+[ @file = "c:\Users\staff\Desktop\Garmin\jlc\jlc\bin\gen\006-B4536-00\source\Rez.mcgen"; @line = 1; ]
+<init> {
+}
